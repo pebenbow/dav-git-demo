@@ -221,8 +221,8 @@ gitGraph
    checkout dev
    branch feature/my-first-change
    checkout feature/my-first-change
-   commit id: "Add my name"
-   commit id: "Update intro section"
+   commit id: "Add my name to contributors list"
+   commit id: "Update hero subtitle"
 ```
 
 ---
@@ -285,8 +285,8 @@ gitGraph
    checkout dev
    branch feature/my-first-change
    checkout feature/my-first-change
-   commit id: "Add my name"
-   commit id: "Update intro section"
+   commit id: "Add my name to contributors list"
+   commit id: "Update hero subtitle"
    checkout dev
    merge feature/my-first-change id: "Merge feature PR"
    checkout main
