@@ -20,6 +20,18 @@ By the end of this workshop you will be able to:
 
 ---
 
+## Part 0: Instructor Setup
+
+*Complete these steps before the workshop. Students do not need to see this section.*
+
+1. Go to `dav-git-demo` on GitHub, click **Use this template > Create a new repository**. Name it something like `dav-git-demo-sp26` and set visibility to Public.
+2. In the new session repo, create the `dev` branch: go to the branch dropdown, type `dev`, and click **Create branch: dev**.
+3. Go to **Settings > Branches** and add protection rules for both `main` and `dev`: enable *Require a pull request before merging* and disable *Allow direct pushes*.
+4. Go to **Settings > Collaborators** and add each student by their GitHub username.
+5. Share the session repo URL with students. They will clone that repo, not this template.
+
+---
+
 ## Part 1: Setup (5 min)
 
 ### Verify Git is installed
