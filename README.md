@@ -134,7 +134,26 @@ This three-step loop is the core Git workflow.
 
 ### Step 1: Make a change
 
-Open any file and make a small edit: add your name to a list, fix a typo, or add a line of text.
+Open `index.html` and add your name to the contributors list. Find this section:
+
+```html
+<ul id="contributor-list">
+  <li>Alice Example</li>
+  <li>Bob Example</li>
+</ul>
+```
+
+Add a new `<li>` with your name:
+
+```html
+<ul id="contributor-list">
+  <li>Alice Example</li>
+  <li>Bob Example</li>
+  <li>Your Name</li>
+</ul>
+```
+
+Save the file and open `index.html` in a browser to confirm your name appears on the page.
 
 ### Step 2: See what changed
 
@@ -176,7 +195,20 @@ git log --oneline
 
 ### Repeat
 
-Make another small change, stage it, and commit. The loop: **edit → `git add` → `git commit`**.
+Make a second change, stage it, and commit. The loop: **edit → `git add` → `git commit`**.
+
+For your second commit, try updating the hero subtitle in `index.html`. Find:
+
+```html
+<p>A simple project for learning version control as a team.</p>
+```
+
+Change the text to anything you like, then stage and commit with a new message:
+
+```bash
+git add index.html
+git commit -m "Update hero subtitle"
+```
 
 Each commit is a new snapshot on your feature branch. Both `main` and `dev` are still untouched:
 
